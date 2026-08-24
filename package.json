@@ -1,0 +1,44 @@
+{
+  "name": "dsh-theme-eyecare",
+  "version": "0.1.0",
+  "description": "Eye-care themes and color palette switcher for DeepSeek Harness Web GUI",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "theme",
+    "eyecare",
+    "color-palette"
+  ],
+  "exports": {
+    ".": "./src/index.js",
+    "./client": "./src/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/j2st1n/dsh-theme-eyecare.git"
+  },
+  "homepage": "https://github.com/j2st1n/dsh-theme-eyecare#readme",
+  "bugs": "https://github.com/j2st1n/dsh-theme-eyecare/issues",
+  "engines": {
+    "node": ">=20"
+  }
+}
