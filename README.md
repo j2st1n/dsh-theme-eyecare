@@ -24,7 +24,13 @@ DeepSeek Harness (DSH) Web GUI 护眼主题与色彩调色板插件。
 
 ## 安装与使用
 
-### 一键安装（自动拉取最新版）
+### 方式一：官方 npm 安装（推荐）
+
+```sh
+dsh plugin --profile web add dsh-theme-eyecare
+```
+
+### 方式二：GitHub 仓库直接安装
 
 ```sh
 dsh plugin --profile web add github:j2st1n/dsh-theme-eyecare

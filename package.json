@@ -1,6 +1,6 @@
 {
   "name": "dsh-theme-eyecare",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Eye-care themes and color palette switcher for DeepSeek Harness Web GUI",
   "type": "module",
   "license": "MIT",
