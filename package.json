@@ -1,6 +1,6 @@
 {
   "name": "dsh-theme-eyecare",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Eye-care themes and color palette switcher for DeepSeek Harness Web GUI",
   "type": "module",
   "license": "MIT",
@@ -24,6 +24,9 @@
     "LICENSE",
     "docs"
   ],
+  "scripts": {
+    "test": "node --test test/eyecare.test.js"
+  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
